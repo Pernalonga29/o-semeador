@@ -1,0 +1,18 @@
+{
+  "name": "o-semeador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jesus, suas parábolas e seus ensinamentos, para conversar com qualquer IA.",
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:Pernalonga29/o-semeador",
+  "bin": { "o-semeador": "server/index.mjs" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test",
+    "manifest": "node scripts/build-manifest.mjs",
+    "site": "node scripts/build-site.mjs",
+    "build": "node scripts/build-packages.mjs"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-22",
+  "publisher": "https://ebible.org",
+  "editions": {
+    "pt": {"name": "Bíblia Portuguesa Mundial", "language": "Português (Brasil)", "ebibleId": "porbrbsl", "license": "Domínio público", "note": "Tradução ainda em revisão pelos editores. Inclui os livros deuterocanônicos."},
+    "pt-livre": {"name": "Bíblia Livre", "language": "Português (Brasil)", "ebibleId": "porbr2018", "license": "CC BY 3.0 BR", "attribution": "© 2018 Diego Santos, Mario Sérgio e Marco Teles. http://sites.google.com/site/biblialivre/ - fevereiro de 2018", "note": "Espaçamento normalizado neste projeto; palavras inalteradas."},
+    "en": {"name": "World English Bible", "language": "English", "ebibleId": "eng-web", "license": "Public domain", "note": "Includes the Deuterocanon/Apocrypha."},
+    "es": {"name": "Santa Biblia libre para el mundo", "language": "Español", "ebibleId": "spablm", "license": "Dominio público", "note": "Traducción aún en revisión por sus editores. Incluye los libros deuterocanónicos."},
+    "fr": {"name": "Sainte Bible libre pour le monde", "language": "Français", "ebibleId": "frasbl", "license": "Domaine public", "note": "Traduction encore en révision par ses éditeurs."},
+    "it": {"name": "Bibbia della libertà italiana", "language": "Italiano", "ebibleId": "itafb", "license": "Pubblico dominio", "note": "Traduzione ancora in revisione da parte degli editori."},
+    "de": {"name": "Lutherbibel 1912", "language": "Deutsch", "ebibleId": "deu1912", "license": "Gemeinfrei"},
+    "ru": {"name": "Библия свободы", "language": "Русский", "ebibleId": "rusfb", "license": "Общественное достояние", "note": "Перевод ещё редактируется издателями."},
+    "zh": {"name": "新标点和合本", "language": "中文（简体）", "ebibleId": "cmn-cu89s", "license": "公有领域"},
+    "ar": {"name": "الكتاب المقدس، فان دايك", "language": "العربية", "ebibleId": "arb-vd", "license": "ملكية عامة"}
+  }
+}

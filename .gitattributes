@@ -1,0 +1,4 @@
+# Os textos são conferidos por SHA-256: o Git não pode trocar as quebras de linha.
+* text=auto eol=lf
+data/bible/*.tsv -text
+*.png binary

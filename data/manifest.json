@@ -1,0 +1,15 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "bible/ar.tsv": "a846c62db2de699284693db33f45fa38d64e2a4fd639175d40af966182bdccc9",
+    "bible/de.tsv": "a769da95b9fcbcc48731fd1ebc2b5e70c7d53a1eaddbda1ec839b4eebe0c7a30",
+    "bible/en.tsv": "3eab01a9c9b4b140763d0f3aa6b0392b98858f7dea7491725255b327fd4ee0d8",
+    "bible/es.tsv": "06a91223f1fdb5e9f3582d7dcd70a6067fbd1561cc58e938b7adb0d4602cd437",
+    "bible/fr.tsv": "2db88ee3a1b699ae6ebd00b20d9c211f5bcaf068244f2f85615aaea0448e54a0",
+    "bible/it.tsv": "0ef84b0a72e1ca1af3c3599ba811a6798f82e6ab7badad2ed669e63cbd29907c",
+    "bible/pt-livre.tsv": "0ce0922bbda70bbc6096fb4ff031baa040a8cc46434db88b8c143280c94ebbff",
+    "bible/pt.tsv": "9bcaa9eb54204dd420cdef2a7c1d938ac8b0bf7ee41253f4b72ebfced75aca02",
+    "bible/ru.tsv": "8b5599804d66ca27d3fa024380c657e06abaadc9863b927983492fb4f7940b5a",
+    "bible/zh.tsv": "81f7931d6ed2617fc7108ce68358f8dd9095a4a8bf70b383375efbc514404731"
+  }
+}

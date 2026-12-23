@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Semeador</title>
+<meta name="description" content="As palavras e parábolas de Jesus, para conversar com qualquer IA. Gratuito e de código aberto.">
+<meta name="theme-color" content="#b9cddd">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="skip" href="#conteudo" data-t="skip">Ir para o conteúdo</a>
+
+<header class="field" id="campo">
+  <svg class="scene" id="cena" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#b9cddd"/><stop offset=".7" stop-color="#e3dfd2"/><stop offset="1" stop-color="#f7dfa8"/>
+      </linearGradient>
+    </defs>
+    <rect width="1440" height="470" fill="url(#ceu)"/>
+    <circle cx="1010" cy="418" r="46" fill="#fff3cf"/>
+    <path fill="#93abbb" d="M0 432 C120 392 210 402 320 380 S560 398 690 412 S930 440 1040 418 S1270 366 1440 396 V480 H0Z"/>
+    <rect y="436" width="1440" height="26" fill="#a9c3cf"/>
+    <path fill="#6d8791" d="M0 462 C200 446 380 456 560 458 S1000 448 1440 454 V490 H0Z"/>
+    <rect y="466" width="1440" height="434" fill="#3b312d"/>
+    <g id="sulcos" fill="#4d413b"></g>
+    <g id="plantas"></g>
+  </svg>
+
+  <nav class="langs" aria-label="Idioma / Language">
+    <button type="button" data-lang="pt" lang="pt">Português</button>
+    <button type="button" data-lang="en" lang="en">English</button>
+    <button type="button" data-lang="es" lang="es">Español</button>
+  </nav>
+  <div class="opening">
+    <h1 data-t="title">O Semeador</h1>
+    <p data-t="lead">As palavras e parábolas de Jesus, para conversar com a IA que você já usa.</p>
+  </div>
+  <div class="ground">
+    <blockquote id="palavra" aria-live="polite"><p data-t="invite">Toque na terra e plante uma palavra.</p><cite></cite></blockquote>
+    <div class="actions">
+      <button type="button" class="sow" id="plantar" data-t="sow">Plantar uma palavra</button>
+      <a class="quiet" href="#levar" data-t="toAi">Levar para a minha IA</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="moment" aria-labelledby="t-momento">
+    <h2 id="t-momento" data-t="momentTitle">Como você está hoje?</h2>
+    <div class="feelings" id="momentos" role="group" aria-labelledby="t-momento"></div>
+    <p class="care" data-t="care">Se a dor estiver grande demais, ou se você pensa em se machucar, fale com alguém agora. Brasil: CVV, 188, dia e noite, de graça. Portugal: 1411. Outros países: findahelpline.com.</p>
+    <div class="answer" id="resposta" aria-live="polite" hidden></div>
+  </section>
+
+  <section class="parables" aria-labelledby="t-parabolas">
+    <div class="shelf">
+      <h2 id="t-parabolas" data-t="parablesTitle">Quarenta parábolas</h2>
+      <p data-t="parablesLead">Histórias de sementes, ovelhas, moedas e filhos que voltam. Escolha uma.</p>
+      <ul id="lista"></ul>
+    </div>
+    <article id="leitura" tabindex="-1" aria-live="polite"></article>
+  </section>
+
+  <section class="take" id="levar" aria-labelledby="t-levar">
+    <h2 id="t-levar" data-t="takeTitle">Leve para a sua IA</h2>
+    <p class="intro" data-t="takeLead">É gratuito, não pede cadastro e leva poucos minutos.</p>
+    <div class="tabs" role="tablist" aria-labelledby="t-levar" id="abas"></div>
+    <div class="panel" role="tabpanel" id="painel" tabindex="0"></div>
+  </section>
+
+  <section class="truth" aria-labelledby="t-verdade">
+    <h2 id="t-verdade" data-t="truthTitle">O que ele é, com franqueza</h2>
+    <div class="columns" id="verdade"></div>
+  </section>
+</main>
+
+<footer>
+  <p data-t="foot">Feito para todas as pessoas, de qualquer fé ou de nenhuma. Textos bíblicos do eBible.org.</p>
+  <p><a href="https://github.com/Pernalonga29/o-semeador" rel="noopener noreferrer" data-t="source">Código e licenças no GitHub</a></p>
+</footer>
+<noscript><p class="noscript">Esta página usa JavaScript próprio, sem rastreadores. As parábolas também estão no repositório do projeto. / This page needs JavaScript; it uses no trackers.</p></noscript>
+<script src="textos.js" defer></script>
+<script src="data/pt.js" defer></script>
+<script src="pagina.js" defer></script>
+</body>
+</html>
